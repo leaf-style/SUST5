@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>科研成果 - Janus/微流控实验室</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", "Microsoft YaHei", Arial, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background-color: #1a365d;
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo h1 {
+            font-size: 1.5rem;
+            margin-left: 10px;
+        }
+
+        .logo-icon {
+            width: 32px;
+            height: 32px;
+            fill: white;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 1.5rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #63b3ed;
+        }
+
+        /* 当前页面高亮 */
+        nav ul li a.active {
+            color: #FFD700;
+            font-weight: bold;
+        }
+
+        /* 下方内容区域：左右完全分隔 */
+        .content-wrapper {
+            display: flex;
+            margin-top: 2rem;
+            gap: 2rem;
+            align-items: flex-start;
+        }
+
+        /* 左侧栏：宽度由内容决定 */
+        .sidebar {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            padding: 2rem;
+            white-space: nowrap;
+        }
+
+        .sidebar h3 {
+            color: #1a365d;
+            margin-bottom: 0.5rem;
+        }
+
+        .sidebar hr {
+            margin: 1rem 0;
+            border: none;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        .sidebar a {
+            display: block;
+            margin-bottom: 1rem;
+            color: #1a365d;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+
+        .sidebar a.active {
+            color: #FFD700;
+            font-weight: bold;
+        }
+
+        .sidebar a:not(.active):hover {
+            background-color: #f1f5f9;
+        }
+
+        /* 右侧内容区：剩余宽度全占 */
+        .main-content {
+            flex: 1;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            padding: 2rem;
+        }
+                    .main-content1 {
+            background: none;
+            box-shadow: none;
+            padding: 0;
+            text-align: center; /* ✅ 新增：让内容居中 */
+        }
+
+        .main-content img {
+            max-width: 100%;
+            height: auto;
+            margin-top: 1rem;
+            border-radius: 6px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <svg class="logo-icon" viewBox="0 0 24 24">
+                    <path d="M19.8 18.4L14 10.67V6.5l1.35-1.69c.26-.33.03-.81-.39-.81H9.04c-.42 0-.65.48-.39.81L10 6.5v4.17L4.2 18.4c-.39.5-.13 1.1.47 1.1h14.66c.6 0 .86-.6.47-1.1z"/>
+                </svg>
+                <h1>Janus/微流控实验室</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="https://leaf-style.github.io/SUST1/">网站首页</a></li>
+                    <li><a href="https://leaf-style.github.io/SUST2-sysjs/">实验室简介</a></li>
+                     <li><a href="https://leaf-style.github.io/SUST3/">获奖情况</a></li>
+                    <li><a href="https://leaf-style.github.io/SUST4-js/">研究团队</a></li>
+                    <li><a href="https://leaf-style.github.io/SUST5/" style="color: #FFEC50; font-weight: bold;">科研成果</a></li>
+                    <li><a href="https://leaf-style.github.io/SUST6/">项目专利</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container content-wrapper">
+        <!-- 左侧：内容区（年份独立卡片） -->
+<!-- 左侧：内容区（年份独立卡片，去外层白框） -->
+<div class="main-content" style="background: none; box-shadow: none; padding: 0;">
+
+    <section id="y2025" style="margin-bottom: 2rem; background: #ffffff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); padding: 2rem;">
+        <h2 style="color: #1a365d; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem;">2025年</h2>
+        <p>1.	Chen, Zhihao, et al. "A “Plug-n-Play” permeable brick-based microfluidic pump." Microfluidics and Nanofluidics 29.1 (2025): 2.</p>
+       <p>2.	Chen, Zhihao, et al. "Inverted conical pore enhancement mechanism for improving reverse breakthrough pressure of a Janus membrane." Colloids and Surfaces A: Physicochemical and Engineering Aspects 708 (2025): 135972.</p>
+       <p>3.	Lu, Zhiqi, et al. "Single-Sheet Multilayer µPADs fabricated by Hand-Tearing and PDMS Stamping." Sensors and Actuators B: Chemical (2025): 138318.</p>
+       <p>4.	Luo, Haojun, et al. "Janus antistatic protective clothing for personal sweat management and electrostatic protection." Chemical Engineering Journal 510 (2025): 161507.</p>
+       <p>5.	Min, Shuqiang, et al. "Janus Membranes with On-Demand Control of Droplets Used in Blood Testing and Information Encryption." ACS Applied Materials & Interfaces (2025).</p>
+       <p>6.	Wu, Yulun, et al. "Multi‐Bioinspired 3D Leaf Apex‐Like Janus Fabrics with Excellent Gravity‐Induced Sweat Shedding." Advanced Functional Materials (2025): e13301.</p>
+       <p>7.	Yu, Xiaohua, et al. "True “Liquid Diode”: Check Valve@ Janus Membrane to Achieve an Extremely High Reverse Breakthrough Pressure." ACS Applied Materials & Interfaces 17.15 (2025): 23286-23294.</p>
+       <p>8.	Zhan, Tonghuan, et al. "Atmospheric pressure difference centrifuge for stable and consistent plasma separation." Sensors and Actuators B: Chemical 426 (2025): 137143.</p>
+       <p>9.	Zhan, Tonghuan, et al. "3D microfluidic analytical device on a single thread for smart point-of-care blood typing." Lab on a Chip 25.11 (2025): 2769-2779.</p>
+       <p>10.	Wu, Xianchang, et al. "Flash: Dual-gradient Filtering Membranes Enable Ultra-fast Plasma Separation." Analytica Chimica Acta (2025): 344269.</p>
+       <p>11.	Chen, Chunrui, et al. "Barcode-integrated cellulose based microfluidic system for intelligent point-of-care blood typing." Lab on a Chip (2025).</p>
+       <p>12.	Xu, Zixuan, et al. "Highly flexible Janus fabric based on TPU spraying and laser processing for personal thermal-wet management." Chemical Engineering Journal (2025): 167553.</p>
+      <p>13.	Tang, Yichen, et al. "Quick-Dry Janus Coolmax Fabric with Rapid Liquid Wicking and Extensive Liquid Diffusion Functions." Colloids and Surfaces A: Physicochemical and Engineering Aspects (2025): 138705.</p>
+    </section>
+
+    <section id="y2024" style="margin-bottom: 2rem; background: #ffffff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); padding: 2rem;">
+        <h2 style="color: #1a365d; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem;">2024年</h2>
+        <p>1.	Liu, Jiahao, et al. "Janus antipyretic pastes for efficient, durable and comfortable personal physical cooling." ACS Applied Materials & Interfaces 16.47 (2024): 65667-65676.</p>
+       <p>2.	Wang, He, et al. "Multi-inspired bump-liked medical protective clothing for effectively profuse perspiration management." Chemical Engineering Journal 499 (2024): 156448.</p>
+       <p>3.	Min, Shuqiang, et al. "Mechanical stretching triggered smart Janus fabrics for dynamic personal moisture/heat management." Chemical Engineering Journal 495 (2024): 153241.</p>
+       <p>4.	Min, Shuqiang, et al. "Multi-inspired Janus fabrics with asymmetric coolmax patterns for rapid sweat diffusion and effective sweat-shedding." Colloids and Surfaces A: Physicochemical and Engineering Aspects 686 (2024): 133300.</p>
+       <p>5.	Min, Shuqiang, et al. "3D wetting gradient Janus sports bras for efficient sweat removal: a strategy to improve women's sports comfort and health." Small 20.44 (2024): 2404137.</p>
+       <p>6.	Yu, Xiaohua, et al. "Durable Janus PDMS membrane through punching microchannels and air-plasma-induced PEG grafting." Colloids and Surfaces A: Physicochemical and Engineering Aspects 703 (2024): 135255.</p>
+       <p>7.	Wu, Xianchang, et al. "Humidity-enhanced microfluidic plasma separation on Chinese Xuan-papers." Lab on a Chip 24.18 (2024): 4379-4389.</p>
+       <p>8.	Xu, Bing, et al. "Rapid and reliable POCT blood typing based on a laser identified RBC agglutination method." Analyst 150.9 (2025): 1862-1871.</p>
+    </section>
+
+    <section id="y2023" style="margin-bottom: 2rem; background: #ffffff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); padding: 2rem;">
+        <h2 style="color: #1a365d; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem;">2023年</h2>
+        <p>1. Zhan, Tonghuan, et al. "Microfluidic cloth-based analytical devices through simple correction pen direct-writing." Sensors and Actuators B: Chemical 375 (2023): 132947.</p>
+       <p>2. Gao, Song, et al. "Mold embossing-based Soft Lithography for Fabrication of Complex Non-rectangular channels." ACS Applied Materials & Interfaces 15.26 (2023): 31755-31764.</p>
+       <p>3. Zhou, Wei, et al. "Highly durable Janus fabrics based on transfer prints for personal moisture management." Small 19.36 (2023): 2302512.</p>
+       <p>4. Min, Shuqiang, et al. "Rapid and easily identifiable blood typing on microfluidic cotton thread-based analytical devices." Lab on a Chip 23.21 (2023): 4680-4689.</p>
+       <p>5. Xu, Bing, et al. "Multi-pores Janus paper with unidirectional liquid transport property toward information encryption/decryption." Colloids and Surfaces A: Physicochemical and Engineering Aspects 664 (2023): 131133.</p>
+       <p>6. Xu, Bing, et al. "Multi-bioinspired Janus-shedding fabric: One-way sweat transport and rapid sweat removal for improved personal moisture management." Colloids and Surfaces A: Physicochemical and Engineering Aspects 675 (2023): 131974.</p>
+    </section>
+
+    <section id="y2022" style="margin-bottom: 2rem; background: #ffffff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); padding: 2rem;">
+        <h2 style="color: #1a365d; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem;">2022年</h2>
+        <p>1. Xu, Bing, et al. "Directional sweat transport of monolayered cotton-fabrics fabricated through femtosecond-laser induced hydrophilization for personal moisture and thermal management." Journal of Colloid and Interface Science 628 (2022): 417-425.</p>
+       <p>2. Xu, Bing, et al. "Multifunctional microfluidic “Particle diode”: One-way particle transport and particle filtration." Sensors and Actuators B: Chemical 367 (2022): 132029.</p>
+       <p>3. Xu, Bing, et al. "Hydrophilic/Hydrophobic SiO2 Nanoparticles Enabled Janus‐Type Paper through Commercial Glaco Spraying and Air‐Plasma Treatment." Advanced Materials Interfaces 9.21 (2022): 2200934.</p>
+       <p>4. Xu, Bing, et al. "Wax Direct‐Writing of Monolayered Janus Fabrics for Personal Moisture Management." Advanced Materials Interfaces 9.15 (2022): 2200438.</p>
+       <p>5. Xu, Bing, et al. "High-performance blood plasma separation based on a Janus membrane technique and RBC agglutination reaction." Lab on a Chip 22.22 (2022): 4382-4392.</p>
+       <p>6. Li, Ang, et al. "Ultrathin silicon nitride membrane with slit-shaped pores for high-performance separation of circulating tumor cells." Lab on a Chip 22.19 (2022): 3676-3686.</p>
+    </section>
+
+</div>
+
+        <!-- 右侧：年份导航 -->
+        <div class="main-content1">
+      <div class="sidebar" style="background: #94ACB3; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); padding: 2rem; white-space: nowrap;">
+             <h3 style="color: #FFEC50; margin-bottom: 0.5rem;">科研成果</h3>
+            <hr style="margin: 1rem 0; border: none; border-top: 1px solid #FFEC50;">
+            <a href="#y2025" style="display: block; margin-top: 1rem; color: #ffffff; font-weight: bold;">2025年</a>
+            <a href="#y2024" style="display: block; margin-top: 1rem; color: #ffffff; font-weight: bold;">2024年</a>
+            <a href="#y2023" style="display: block; margin-top: 1rem; color: #ffffff; font-weight: bold;">2023年</a>
+            <a href="#y2022" style="display: block; margin-top: 1rem; color: #ffffff; font-weight: bold;">2022年</a>
+        </div>
+    </div>
+
+</body>
+</html>
